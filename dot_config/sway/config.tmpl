@@ -53,6 +53,7 @@ exec $discord
 exec $is-worktime && $slack
 exec $browser
 exec wlsunset -T 6500 -t 3600 -S 07:00 -s 20:00
+exec flatpak run ink.whis.Whis
 
 {{ if (or (eq .chezmoi.hostname "laptop-sericea") (eq .chezmoi.hostname "work-laptop")) }}
 # Sleep and lock
@@ -91,6 +92,7 @@ bindsym Print exec $screenshot
 bindsym $mod+b exec $clipboard_screenshot
 bindsym $mod+Shift+m exec "swaync-client -t -sw"
 bindsym --release Shift+Print exec $screenclip
+bindsym Ctrl+Mod5+slash exec flatpak run ink.whis.Whis --toggle
 bindsym XF86AudioRaiseVolume exec pactl set-sink-volume @DEFAULT_SINK@ +5%
 bindsym XF86AudioLowerVolume exec pactl set-sink-volume @DEFAULT_SINK@ -5%
 bindsym XF86AudioMute exec pactl set-sink-mute @DEFAULT_SINK@ toggle
