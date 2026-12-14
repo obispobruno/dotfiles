@@ -19,6 +19,8 @@
 $env.PATH = ($env.PATH | append '/home/linuxbrew/.linuxbrew/bin/')
 $env.PATH = ($env.PATH | append '/home/linuxbrew/.linuxbrew/sbin/')
 $env.PATH = ($env.PATH | append '/home/linuxbrew/.linuxbrew/opt/libpq/bin')
+# rustup (keg-only) must precede brew's `rust` so cargo honours rust-toolchain.toml
+$env.PATH = ($env.PATH | prepend '/home/linuxbrew/.linuxbrew/opt/rustup/bin')
 $env.PATH = ($env.PATH | append $"($env.HOME)/.local/bin")
 $env.EDITOR = 'nvim'
 
