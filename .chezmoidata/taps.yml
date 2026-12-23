@@ -6,3 +6,4 @@ taps:
       - shopify/shopify
       - anomalyco/tap
       - basecamp/tap
+      - qdrant/tap

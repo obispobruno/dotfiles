@@ -74,6 +74,7 @@ packages:
       - hashicorp/tap/terraform
       - shopify/shopify/shopify-cli
       - anomalyco/tap/opencode-v2
+      - qdrant/tap/qcloud
       - terragrunt
       - gnu-units
       - flyctl
